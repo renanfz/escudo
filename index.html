@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09213d">
+  <title>ESCUDO — Proteção digital para todos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio" data-page="inicio" aria-label="ESCUDO - Início">
+        <span class="brand-mark">⬡</span>
+        <span><strong>ESCUDO</strong><small>PROTEÇÃO DIGITAL</small></span>
+      </a>
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav class="nav-list" aria-label="Navegação principal">
+        <button class="nav-item active" data-page="inicio" aria-label="Início" aria-current="page"><span aria-hidden="true">⌂</span><span class="nav-label">Início</span></button>
+        <button class="nav-item" data-page="verificar" aria-label="Verificar conteúdo"><span aria-hidden="true">⌕</span><span class="nav-label">Analisar</span></button>
+        <button class="nav-item" data-page="familia" aria-label="Modo família"><span aria-hidden="true">♧</span><span class="nav-label">Família</span></button>
+        <button class="nav-item" data-page="emergencia" aria-label="Ajuda após um golpe"><span aria-hidden="true">＋</span><span class="nav-label">Ajuda</span></button>
+        <button class="nav-item" data-page="aprender" aria-label="Aprenda a se proteger"><span aria-hidden="true">▤</span><span class="nav-label">Aprender</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="privacy-note"><span>🔒</span><div><b>Sua privacidade importa</b><small>Não compartilhe senhas ou códigos de acesso.</small></div></div>
+        <small class="version">Protótipo demonstrativo · v1.0</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-brand" data-page="inicio"><span class="brand-mark">⬡</span> ESCUDO</button>
+        <div class="topbar-right"><span class="status-dot" aria-hidden="true"></span><span>Central de proteção</span></div>
+      </header>
+
+      <section class="page active" id="page-inicio" aria-labelledby="heading-inicio">
+        <div class="welcome">
+          <div><p class="eyebrow">SEGURANÇA DIGITAL SIMPLES</p><h1 id="heading-inicio" tabindex="-1">Olá! Vamos manter<br><em>você protegido?</em></h1>
+          <p class="lead">Uma pausa antes de clicar ou pagar pode evitar um golpe.</p>
+          <button class="btn btn-primary" data-go="verificar">⌕ &nbsp; Verificar uma mensagem</button></div>
+          <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="shield">✓</div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">SUAS FERRAMENTAS</p><h2>Como podemos ajudar?</h2></div><span class="muted">Escolha uma opção</span></div>
+        <div class="feature-grid">
+          <button class="feature-card blue" data-go="verificar"><span class="feature-icon" aria-hidden="true">⌕</span><b>Verificar conteúdo</b><span>Mensagens e links suspeitos.</span><i>Analisar →</i></button>
+          <button class="feature-card green" data-go="familia"><span class="feature-icon" aria-hidden="true">♧</span><b>Modo família</b><span>Contatos de confiança e alertas.</span><i>Conhecer →</i></button>
+          <button class="feature-card orange" data-go="emergencia"><span class="feature-icon" aria-hidden="true">＋</span><b>Fui vítima de golpe</b><span>Primeiras medidas para agir.</span><i>Ver passos →</i></button>
+          <button class="feature-card purple" data-go="aprender"><span class="feature-icon" aria-hidden="true">▤</span><b>Aprenda a se proteger</b><span>Sinais comuns de fraude.</span><i>Ver dicas →</i></button>
+        </div>
+        <div class="bottom-callout"><span class="callout-icon" aria-hidden="true">ⓘ</span><div><b>Desconfie da urgência.</b><p>Confirme pedidos inesperados por outro canal.</p></div></div>
+      </section>
+
+      <section class="page" id="page-verificar" aria-labelledby="heading-verificar">
+        <div class="page-heading"><p class="eyebrow">ANÁLISE DE SEGURANÇA</p><h1 id="heading-verificar" tabindex="-1">Verificar conteúdo</h1><p class="lead">Cole uma mensagem ou link suspeito para ver sinais de alerta.</p></div>
+        <div class="content-card checker">
+          <label for="contentInput">Mensagem ou link</label>
+          <textarea id="contentInput" rows="6" placeholder="Cole o conteúdo suspeito"></textarea>
+          <div class="input-help"><span>Não inclua senhas ou códigos.</span><span id="charCount" aria-live="polite">0 caracteres</span></div>
+          <div class="checker-actions"><button class="btn btn-primary" id="analyzeBtn">⌕ &nbsp; Analisar agora</button><button class="btn btn-quiet" id="clearBtn">Limpar</button></div>
+          <div id="analysisResult" class="analysis-result hidden" aria-live="polite"></div>
+          <div class="demo-disclaimer">ⓘ Protótipo local. Não garante segurança.</div>
+        </div>
+        <details class="extra-tips"><summary>O que fazer com uma mensagem suspeita?</summary>
+          <div class="tips-row"><div class="tip-mini"><b>Pare</b><span>Não clique nem pague agora.</span></div><div class="tip-mini"><b>Confira</b><span>Use um canal oficial e independente.</span></div><div class="tip-mini"><b>Peça ajuda</b><span>Converse com alguém de confiança.</span></div></div>
+        </details>
+      </section>
+
+      <section class="page" id="page-familia" aria-labelledby="heading-familia">
+        <div class="page-heading"><p class="eyebrow">REDE DE CONFIANÇA</p><h1 id="heading-familia" tabindex="-1">Modo família</h1><p class="lead">Contatos de confiança e alertas simulados.</p></div>
+        <div class="family-layout">
+          <div class="content-card">
+            <div class="card-top"><div><span class="mini-icon green-bg">♧</span><h2>Contatos de confiança</h2></div><span class="pill pill-demo">Demonstração</span></div>
+            <p class="muted">Alertas são simulados e não enviam dados.</p>
+            <div id="contactList" class="contact-list"><div class="contact"><span class="contact-avatar">M</span><div><b>Maria (exemplo)</b><small>Familiar de confiança · contato fictício</small></div><span class="contact-state">Exemplo</span></div></div>
+            <button class="btn btn-outline" id="addContact">＋ Simular contato</button>
+            <div id="contactNotice" class="inline-notice hidden"></div>
+          </div>
+          <div class="content-card alert-preview">
+            <span class="mini-icon orange-bg">♢</span><p class="eyebrow">PRÉVIA DE NOTIFICAÇÃO</p><h2>Alerta para a família</h2>
+            <p class="muted">Prévia de um aviso simulado.</p>
+            <div class="notification"><div class="notification-head"><span>⬡ ESCUDO</span><small>Exemplo</small></div><b>⚠ Possível golpe</b><p>Confirme com seu familiar antes de transferir.</p></div>
+            <button class="btn btn-primary full" id="sendAlert">Testar aviso</button><p id="alertStatus" class="small-status" aria-live="polite">Nenhum aviso real será enviado.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-emergencia" aria-labelledby="heading-emergencia">
+        <div class="page-heading"><p class="eyebrow">ORIENTAÇÃO IMEDIATA</p><h1 id="heading-emergencia" tabindex="-1">Fui vítima de golpe. E agora?</h1><p class="lead">Respire. Estes primeiros passos podem ajudar a reduzir prejuízos.</p></div>
+        <div class="emergency-banner"><span>!</span><div><b>Não envie mais dinheiro nem continue a conversa.</b><p>Em risco imediato, procure ajuda de emergência.</p></div></div>
+        <div class="content-card checklist-card"><div class="card-top"><div><p class="eyebrow">CHECKLIST DE AÇÃO</p><h2 id="checklistTitle">Primeiros passos</h2></div><span class="progress-label" id="progressLabel">0 de 5 concluídas</span></div><div class="progress-track"><div id="progressBar"></div></div>
+          <div class="checklist">
+            <div class="check-row"><label class="check-action"><input type="checkbox"><span class="check-custom" aria-hidden="true"></span><span><b>Contate seu banco pelos canais oficiais</b></span></label><details class="step-details"><summary>Orientação</summary><p>Peça o bloqueio de cartões, conta ou transações. Use o telefone do aplicativo ou do cartão.</p></details></div>
+            <div class="check-row"><label class="check-action"><input type="checkbox"><span class="check-custom" aria-hidden="true"></span><span><b>Se fez um Pix, avise o banco imediatamente</b></span></label><details class="step-details"><summary>Orientação</summary><p>Solicite análise pelo Mecanismo Especial de Devolução (MED). A devolução não é garantida.</p></details></div>
+            <div class="check-row"><label class="check-action"><input type="checkbox"><span class="check-custom" aria-hidden="true"></span><span><b>Proteja suas contas e dispositivos</b></span></label><details class="step-details"><summary>Orientação</summary><p>Troque senhas em um dispositivo confiável, encerre sessões desconhecidas e ative autenticação em duas etapas.</p></details></div>
+            <div class="check-row"><label class="check-action"><input type="checkbox"><span class="check-custom" aria-hidden="true"></span><span><b>Guarde provas e registre um boletim de ocorrência</b></span></label><details class="step-details"><summary>Orientação</summary><p>Salve conversas, comprovantes, números, links e horários. Procure a Polícia Civil ou a delegacia eletrônica do seu estado.</p></details></div>
+            <div class="check-row"><label class="check-action"><input type="checkbox"><span class="check-custom" aria-hidden="true"></span><span><b>Avise pessoas próximas</b></span></label><details class="step-details"><summary>Orientação</summary><p>Se sua conta foi invadida, avise seus contatos por outro canal.</p></details></div>
+          </div>
+          <div class="demo-disclaimer">Orientações gerais. Siga também as instruções do banco e das autoridades.</div>
+        </div>
+      </section>
+
+      <section class="page" id="page-aprender" aria-labelledby="heading-aprender">
+        <div class="page-heading"><p class="eyebrow">EDUCAÇÃO DIGITAL</p><h1 id="heading-aprender" tabindex="-1">Aprenda a se proteger</h1><p class="lead">Reconheça sinais comuns de fraude.</p></div>
+        <div class="learn-grid">
+          <article class="learn-card"><span class="learn-symbol blue-bg" aria-hidden="true">✉</span><p class="eyebrow">MENSAGENS</p><h2>Falso familiar</h2><p>Alguém troca de número e pede dinheiro com urgência.</p><details class="learn-advice"><summary>Como se proteger</summary><span>Ligue para o número antigo ou confirme pessoalmente. Não faça Pix apenas com base na mensagem.</span></details></article>
+          <article class="learn-card"><span class="learn-symbol orange-bg" aria-hidden="true">▣</span><p class="eyebrow">LIGAÇÕES</p><h2>Falso funcionário do banco</h2><p>Alguém diz que sua conta está em risco e pede senha, código ou transferência.</p><details class="learn-advice"><summary>Como se proteger</summary><span>Desligue e procure o banco pelo aplicativo ou telefone oficial. Nunca informe senhas ou códigos.</span></details></article>
+          <article class="learn-card"><span class="learn-symbol purple-bg" aria-hidden="true">↗</span><p class="eyebrow">INTERNET</p><h2>Links falsos</h2><p>Promoções, entregas ou cobranças levam a páginas falsas.</p><details class="learn-advice"><summary>Como se proteger</summary><span>Confira o endereço e acesse serviços digitando o site oficial no navegador.</span></details></article>
+          <article class="learn-card"><span class="learn-symbol green-bg" aria-hidden="true">＄</span><p class="eyebrow">PAGAMENTOS</p><h2>Comprovante falso</h2><p>Um comprovante editado tenta confirmar um pagamento.</p><details class="learn-advice"><summary>Como se proteger</summary><span>Confira o valor no extrato ou aplicativo antes de entregar produtos.</span></details></article>
+        </div>
+      </section>
+
+      <footer class="footer"><span>ESCUDO © 2026 · Protótipo acadêmico</span><span>Segurança digital com linguagem simples</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
